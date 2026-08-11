@@ -49,17 +49,20 @@ class FriendAdapter(
 
         val friend = friendList[position]
 
-        holder.tvFriendName.text = friend.name
+        holder.tvFriendName.text =
+            friend.name
 
         holder.tvFriendLocation.text =
             "Location: ${friend.latitude}, ${friend.longitude}"
 
         holder.btnViewLocation.setOnClickListener {
+
             onViewLocationClick(friend)
         }
     }
 
     override fun getItemCount(): Int {
+
         return friendList.size
     }
 }

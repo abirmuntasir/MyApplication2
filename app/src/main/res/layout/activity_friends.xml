@@ -5,19 +5,29 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="16dp">
+    android:background="@color/white">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="My Friends"
-        android:textSize="26sp"
-        android:textStyle="bold"
-        android:layout_marginBottom="16dp"/>
+    <!-- Toolbar -->
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbarFriends"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:layout_marginTop="25dp"
+        android:background="@color/white"
+        android:title="My Friends"
+        android:titleTextColor="@color/black"
+        app:navigationIcon="@drawable/ic_menu"
+        xmlns:app="http://schemas.android.com/apk/res-auto" />
+
+
+    <!-- Friends List -->
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerFriends"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"/>
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp" />
 
 </LinearLayout>

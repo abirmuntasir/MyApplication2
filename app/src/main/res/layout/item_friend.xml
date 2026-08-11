@@ -6,15 +6,21 @@
     android:layout_height="wrap_content"
     android:orientation="vertical"
     android:padding="16dp"
-    android:layout_marginBottom="8dp">
+    android:layout_marginBottom="8dp"
+    android:background="@color/white">
+
+    <!-- Friend Name -->
 
     <TextView
         android:id="@+id/tvFriendName"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="User Name"
+        android:textColor="@color/black"
         android:textSize="20sp"
-        android:textStyle="bold"/>
+        android:textStyle="bold" />
+
+    <!-- Friend Location -->
 
     <TextView
         android:id="@+id/tvFriendLocation"
@@ -22,13 +28,18 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="6dp"
         android:text="Location: 0.0, 0.0"
-        android:textSize="14sp"/>
+        android:textColor="@color/black"
+        android:textSize="14sp" />
+
+    <!-- View Location Button -->
 
     <Button
         android:id="@+id/btnViewLocation"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
-        android:text="View Location"/>
+        android:backgroundTint="@color/black"
+        android:text="View Location"
+        android:textColor="@color/white" />
 
 </LinearLayout>

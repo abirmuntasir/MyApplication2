@@ -4,6 +4,12 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- Internet & Network Permissions for Google Maps -->
+    <uses-permission
+        android:name="android.permission.INTERNET" />
+    <uses-permission
+        android:name="android.permission.ACCESS_NETWORK_STATE" />
+
     <!-- Location Permission -->
     <uses-permission
         android:name="android.permission.ACCESS_FINE_LOCATION" />
@@ -35,6 +41,14 @@
         <activity
             android:name=".MainActivity"
             android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
+
+
+        <!-- Map Activity (নতুন যুক্ত করা হয়েছে) -->
+
+        <activity
+            android:name=".MapActivity"
+            android:exported="false"
             android:windowSoftInputMode="adjustResize" />
 
 
